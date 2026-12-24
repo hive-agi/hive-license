@@ -7,8 +7,8 @@
  ;; (which brings hive-dsl). All pure Clojure, no crypto library and no native
  ;; code — signing stays on the JDK provider unless a host installs its own
  ;; signer, so a heavier stack is an option and never a dependency.
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
-        metosin/malli {:mvn/version "0.20.3"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
+        metosin/malli {:mvn/version "0.20.4"}
         io.github.hive-agi/hive-spi {:mvn/version "1.6.2"}}
 
  :aliases
